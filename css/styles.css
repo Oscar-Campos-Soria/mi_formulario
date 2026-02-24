@@ -1,0 +1,154 @@
+/* Importamos una fuente mucho más moderna desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* 1. RESET Y FUENTE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 2. FONDO MODERNO CON GRADIENTE */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #9f7bc4 100%);
+    min-height: 100vh;
+    color: #333;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3. CAJA PRINCIPAL (Efecto Glass/Flotante) */
+.contenedor-formulario {
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    max-width: 650px;
+    padding: 40px 35px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #1a202c;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+h2 i { color: #667eea; }
+
+/* 4. GRUPOS DE CAMPOS */
+fieldset {
+    border: none;
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);
+}
+
+legend {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 8px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(102, 126, 234, 0.4);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #4a5568;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+/* 5. CONTROLES CON ANIMACIÓN */
+input[type="text"], input[type="email"], input[type="password"],
+input[type="tel"], input[type="number"], input[type="date"],
+input[type="time"], select, textarea, input[type="file"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al seleccionar un input (Focus) */
+input:focus, select:focus, textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+    outline: none;
+    transform: translateY(-2px); /* El input da un pequeño salto hacia arriba */
+}
+
+/* Radios y Checks */
+.opciones-radio, .opciones-check {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+.opciones-radio label, .opciones-check label {
+    margin-bottom: 0;
+    text-transform: none;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+/* 6. BOTONES VISTOSOS */
+.botones {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-enviar {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    box-shadow: 0 4px 15px rgba(72, 187, 120, 0.3);
+}
+
+.btn-enviar:hover {
+    transform: translateY(-3px); /* Efecto de flotar al pasar el mouse */
+    box-shadow: 0 6px 20px rgba(72, 187, 120, 0.5);
+}
+
+.btn-limpiar {
+    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    box-shadow: 0 4px 15px rgba(245, 101, 101, 0.3);
+}
+
+.btn-limpiar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(245, 101, 101, 0.5);
+}
+
+/* Ajustes extra para el resumen de datos (procesar.php) */
+.dato-item { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; font-size: 15px; }
+.dato-item i { color: #667eea; margin-right: 10px; font-size: 20px; vertical-align: middle; }
+.dato-item strong { color: #2d3748; }
+.btn-volver { display: block; text-align: center; text-decoration: none; margin-top: 25px; }
